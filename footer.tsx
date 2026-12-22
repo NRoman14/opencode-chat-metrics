@@ -1,7 +1,7 @@
 import type { Context } from "@opencode/plugin/tui/context";
 import { createEffect, createMemo, createSignal, onCleanup } from "solid-js";
-import { elapsed, quickInfo } from "../shared/session-data.ts";
-import { createRateEstimate, number, outputSample, sessionMetrics } from "../shared/metrics.ts";
+import { elapsed, quickInfo } from "./lib/session-data.ts";
+import { createRateEstimate, number, outputSample, sessionMetrics } from "./lib/metrics.ts";
 
 export function PromptFooter(props: { context: Context; sessionID?: string; mode: "normal" | "shell" }) {
   const context = props.context, theme = context.theme;

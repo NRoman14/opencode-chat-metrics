@@ -1,0 +1,7 @@
+{
+  "source": "opencode-personal-shared",
+  "files": [
+    "metrics.ts",
+    "session-data.ts"
+  ]
+}
